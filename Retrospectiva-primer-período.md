@@ -1,0 +1,3 @@
+#### Resumiendo el período de trabajo que concluye, podemos decir que la comunicación comenzó fluída, rápidamente armamos el grupo y comenzaron las ideas acerca de la organización, pero el interés disminuyó al aumentar la complejidad de los trabajos. Varios compañeros desistieron al no poder adaptarse a la modalidad.
+####  Como acción, para los próximos sprints nos comprometemos a mejorar la comunicación, ayudándonos mutuamente y desarrollando encuentros y un cronograma para sortear los obstáculos individuales y grupales que se presenten.
+[Retrospectiva y Compromisos](https://ideaboardz.com/retros/export/4511405/Sprint1.pdf)
