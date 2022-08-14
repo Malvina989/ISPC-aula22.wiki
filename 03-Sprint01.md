@@ -7,6 +7,7 @@
 * [Cv.pdf](https://github.com/Malvina989/ISPC-aula22/blob/main/Cv.pdf)
 * [Salvador_Beron_CV_2.pdf](https://github.com/Malvina989/ISPC-aula22/blob/main/Salvador_Beron_CV_2.pdf)
 * [CV_Yasmin_Burrut.pdf](https://github.com/Malvina989/ISPC-aula22/blob/main/CV_Yasmin_Burrut.pdf)
+* [ChialvaElizabeth_CV](https://github.com/Malvina989/ISPC-aula22/blob/main/Elizabeth%20Chialva_CV.pdf) 
 * Agregar archivos faltantes...
 *
 *
