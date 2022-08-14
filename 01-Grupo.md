@@ -18,6 +18,6 @@
 
 * Alumno 1: [Malvina Christiansen](https://github.com/Malvina989)
 * Alumno 2: [Salvador Berón](https://github.com/SalvadorBeron)
-* Alumno 3:
+* Alumno 3: [Yasmin Lara Burrut](https://github.com/Nawsper)
 
 
