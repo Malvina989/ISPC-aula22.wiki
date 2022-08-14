@@ -2,7 +2,7 @@
 ## [Salvador_Beron](https://github.com/Malvina989/ISPC-aula22/tree/Salvador_Beron) --> Salvador Berón -- Usuario Git [SalvadorBeron](https://github.com/SalvadorBeron) 
 
 * Phyton: [Ej.3 Phyton](https://github.com/Malvina989/ISPC-aula22/blob/Salvador_Beron/Actividad%203%20Phyton%20Salvador%20Ber%C3%B3n.py)
-* Base de datos [Script BDD](https://github.com/Malvina989/ISPC-aula22/blob/Salvador_Beron/Script%20Salvador%20Ber%C3%B3n.sql)
+* Base de datos puntos 1 y 2 [Script BDD](https://github.com/Malvina989/ISPC-aula22/blob/Salvador_Beron/Script%20Salvador%20Ber%C3%B3n.sql)
 * Base de datos consulta 9 [BDD_SalvadorBeron_Consulta 9](https://github.com/Malvina989/ISPC-aula22/blob/Salvador_Beron/Consulta%209%20BDD%20Salvador%20Ber%C3%B3n.sql)
 * Ética: 
 
